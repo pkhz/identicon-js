@@ -1,0 +1,15 @@
+{
+  "name": "identicon",
+  "version": "0.2.1",
+  "description": "A port of GitHub's identicon algorithm to JavaScript",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js",
+    "cli": "node cli.js"
+  },
+  "author": "David Graham <david.malcom.graham@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "pngjs": "^6.0.0"
+  }
+}
